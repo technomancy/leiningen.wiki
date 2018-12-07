@@ -228,11 +228,11 @@ Please note that inclusion on this list does not constitute endorsement by the L
 
 ## Databases
 
+-   [clj-dynamodb-local](https://github.com/dmcgillen/clj-dynamodb-local) Download and run an instance of DynamoDB Local
 -   [clj-sql-up](https://github.com/ckuttruff/clj-sql-up) A simple plugin for running SQL database migrations
 -   [datomic-schema-grapher](https://github.com/felixflores/datomic_schema_grapher) A library and lein plugin for graphing datomic schemas
 -   [drift](http://github.com/macourtney/drift) Create and run Rails like database migrations in Clojure
 -   [lein-dbmaintain](https://github.com/mysema/lein-dbmaintain) DbMaintain integration for Leiningen
--   [lein-dynamodb-local](https://github.com/dmcgillen/lein-dynamodb-local) Download and run an instance of DynamoDB Local
 -   [lein-embongo](https://github.com/joelittlejohn/lein-embongo) Create a managed/embedded instance of MongoDB during a lein build (e.g. for integration testing).
 -   [lein-flyway](https://github.com/metaphor/lein-flyway) - Flyway Migration Tool ported to Leiningen
 -   [lein-h2](https://github.com/joelittlejohn/lein-h2) - Start a TCP mode H2 database server as part of your lein build.

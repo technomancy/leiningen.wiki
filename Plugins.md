@@ -11,6 +11,8 @@ Please note that inclusion on this list does not constitute endorsement by the L
 -   [lein-kibit](https://github.com/jonase/kibit) static code analysis to find more idiomatic ways to write your Clojure code.
 -   [lein-eastwood](https://github.com/jonase/eastwood) A Clojure linting tool that inspects Clojure code and reports possible problems.
 -   [lein-bikeshed](https://github.com/dakrone/lein-bikeshed) Notify you if your code is bad
+-   [lein-check-namespace-decls](https://github.com/camsaul/lein-check-namespace-decls) Linter that checks whether your `ns` forms are sorted and don't include unused namespaces
+-   [lein-docstring-checker](https://github.com/camsaul/lein-docstring-checker) Linter that checks that all public vars have docstrings
 -   [lein-ancient](https://github.com/xsc/lein-ancient) Check your projects and plugins for outdated dependencies.
 -   [ultra](https://github.com/venantius/ultra) A Leiningen plugin for a superior development environment
 -   [lein-try](https://github.com/rkneufeld/lein-try) Try out libraries without creating a dummy project/dependency.

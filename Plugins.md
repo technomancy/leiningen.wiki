@@ -251,6 +251,7 @@ Please note that inclusion on this list does not constitute endorsement by the L
 -   [codox](https://github.com/weavejester/codox) A tool for generating API documentation from Clojure source code. (html)
 -   [lein-asciidoctor](https://github.com/asciidoctor/asciidoctor-lein-plugin) Generate documentation using [Asciidoctor](http://asciidoctor.org)
 -   [lein-clique](https://github.com/Hendekagon/lein-clique) Generate a graph of dependencies between the functions in your project
+-   [lein-deps-table](https://github.com/ejschoen/lein-deps-table) Generate CSV file of dependencies.
 -   [lein-html5-docs](https://github.com/tsdh/lein-html5-docs) Generate HTML5 API docs
 -   [lein-javadoc](https://github.com/davidsantiago/lein-javadoc) Automatically run javadoc on the java sources in your project
 -   [lein-licenses](https://github.com/technomancy/lein-licenses) List licenses of all dependencies

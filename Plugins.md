@@ -249,6 +249,7 @@ Please note that inclusion on this list does not constitute endorsement by the L
 
 -   [cloc](https://github.com/jaley/cloc) Generate API docs for your project and dependencies and serve them through a local web server, with a fast Lucene full-text search.
 -   [codox](https://github.com/weavejester/codox) A tool for generating API documentation from Clojure source code. (html)
+-   [lein-art](https://github.com/vivid-inc/ash-ra-template) Render Ash Ra Template (ART) templates with Clojure language processing.
 -   [lein-asciidoctor](https://github.com/asciidoctor/asciidoctor-lein-plugin) Generate documentation using [Asciidoctor](http://asciidoctor.org)
 -   [lein-clique](https://github.com/Hendekagon/lein-clique) Generate a graph of dependencies between the functions in your project
 -   [lein-deps-table](https://github.com/ejschoen/lein-deps-table) Generate CSV file of dependencies.

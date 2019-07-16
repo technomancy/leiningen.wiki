@@ -10,6 +10,7 @@ Please note that these are 3rd-party releases not supported by the Leiningen tea
 * [Chocolatey](http://chocolatey.org/packages/lein) (Windows, `choco install lein`)
 * [FreeBSD Ports](http://www.freshports.org/devel/leiningen/)
 * [SDKMAN!](http://sdkman.io/)
+* [openSUSE](https://build.opensuse.org/package/show/devel:languages:clojure/leiningen)
 
 If your package manager doesn't include Leiningen, remember that it's
 easy to install manually, as described in the

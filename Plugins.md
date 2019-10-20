@@ -47,7 +47,7 @@ Please note that inclusion on this list does not constitute endorsement by the L
 -   [lein-figwheel](https://github.com/bhauman/lein-figwheel) Pushes ClojureScript code changes to the client as you code
 -   [lein-file-replace](https://github.com/jcrossley3/lein-file-replace) Replace text in files with other text, possibly from a project map
 -   [lein-filegen](https://github.com/ThoughtWorksInc/lein-filegen) Generate files from data and a template
--   [lein-fore-prob](https://github.com/bfontaine/probs-from-4clj) Import problems from [4clojure](http://www.4clojure.com)
+-   [lein-fore-prob](https://github.com/bfontaine/lein-fore-prob) Import problems from [4clojure](http://www.4clojure.com)
 -   [lein-git-info](https://github.com/hilsonchang2018/lein-git-info) Generate current project and all "checkouts" projects git information to file resources/version.txt
 -   [lein-git-deps](https://github.com/tobyhede/lein-git-deps) Pull dependencies via git
 -   [lein-git-version](https://github.com/cvillecsteele/lein-git-version) Middleware DRYs up versions by substituting version info found in git tags into project map.

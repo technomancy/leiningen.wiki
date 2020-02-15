@@ -3,7 +3,7 @@ Leiningen is available in a number of package managers:
 * [Ubuntu 18.04](https://launchpad.net/ubuntu/+source/leiningen-clojure)
 * [nix](https://github.com/NixOS/nixpkgs/blob/master/pkgs/development/tools/build-managers/leiningen/default.nix)
 * [Homebrew](https://github.com/Homebrew/homebrew-core/blob/master/Formula/leiningen.rb) (macOS, `brew install leiningen`)
-* ~~[Arch AUR](https://aur.archlinux.org/packages/leiningen/)~~ deleted
+* [Archlinux](https://www.archlinux.org/packages/community/any/leiningen/)
 * [Chocolatey](http://chocolatey.org/packages/lein) (Windows, `choco install lein`)
 * [FreeBSD Ports](http://www.freshports.org/devel/leiningen/)
 * [SDKMAN!](http://sdkman.io/)

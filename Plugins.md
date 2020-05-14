@@ -258,6 +258,7 @@ Please note that inclusion on this list does not constitute endorsement by the L
 -   [lein-html5-docs](https://github.com/tsdh/lein-html5-docs) Generate HTML5 API docs
 -   [lein-javadoc](https://github.com/davidsantiago/lein-javadoc) Automatically run javadoc on the java sources in your project
 -   [lein-licenses](https://github.com/technomancy/lein-licenses) List licenses of all dependencies
+-   [lein-licenses-file](https://github.com/guv/lein-licenses-file) Writes the licenses of all dependencies to a file in EDN format.
 -   [lein-margauto](https://github.com/tranchis/lein-margauto) Watches your source directories for changes to your clojure source files and rebuilds the Marginalia documentation whenever you update your source code
 -   [lein-marginalia](https://github.com/fogus/lein-marginalia) Generate [Marginalia](https://github.com/fogus/marginalia) documentation
 -   [lein-mustache](https://github.com/achin/lein-mustache) Evaluate Mustache templates with Clojure data files (e.g. for creating templatized documentation)

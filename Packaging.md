@@ -1,6 +1,7 @@
 Leiningen is available in a number of package managers:
 * [Debian unstable and testing](https://packages.debian.org/sid/leiningen)
 * [Ubuntu 18.04](https://launchpad.net/ubuntu/+source/leiningen-clojure)
+* [asdf](https://github.com/miorimmax/asdf-lein)
 * [nix](https://github.com/NixOS/nixpkgs/blob/master/pkgs/development/tools/build-managers/leiningen/default.nix)
 * [Homebrew](https://github.com/Homebrew/homebrew-core/blob/master/Formula/leiningen.rb) (macOS, `brew install leiningen`)
 * [Archlinux](https://www.archlinux.org/packages/community/any/leiningen/)

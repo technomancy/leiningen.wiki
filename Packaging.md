@@ -1,5 +1,5 @@
 Leiningen is available in a number of package managers:
-* [Debian unstable and testing](https://packages.debian.org/sid/leiningen)
+* [Debian](https://packages.debian.org/stable/leiningen) (since Buster)
 * [Ubuntu 18.04](https://launchpad.net/ubuntu/+source/leiningen-clojure)
 * [asdf](https://github.com/miorimmax/asdf-lein)
 * [nix](https://github.com/NixOS/nixpkgs/blob/master/pkgs/development/tools/build-managers/leiningen/default.nix)
@@ -13,6 +13,5 @@ Leiningen is available in a number of package managers:
 
 Please note that these are 3rd-party releases not supported by the Leiningen team.
 
-If your package manager doesn't include Leiningen, remember that it's
-easy to install manually, as described in the
+If your package manager doesn't include Leiningen, the manual install process is described in the
 [README](https://github.com/technomancy/leiningen/blob/stable/README.md).

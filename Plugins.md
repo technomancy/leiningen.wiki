@@ -118,6 +118,7 @@ Please note that inclusion on this list does not constitute endorsement by the L
 -   [lein-cirru-sepal](https://github.com/Cirru/lein-cirru-sepal) Compile Cirru code into Clojure subset.
 -   [lein-cl2c](http://github.com/chlorinejs/lein-cl2c) Compile Chlorine (a subset of Clojure) and Hiccup to Javascript/HTML files
 -   [lein-cljsbuild](http://github.com/emezeske/lein-cljsbuild) Compile ClojureScript automatically upon modification and share code between Clojure and ClojureScript
+-   [lein-shadow](https://gitlab.com/nikperic/lein-shadow) Compile ClojureScript with [shadow-cljs](https://shadow-cljs.github.io/docs/UsersGuide.html) and manage JavaScript dependencies with a Node.js package manager (e.g. NPM or Yarn)
 -   [lein-clr](https://github.com/kumarshantanu/lein-clr) Automate build tasks for ClojureCLR projects on .NET and Mono
 -   [lein-coffeescript](https://github.com/vbauer/lein-coffeescript) Compile [CoffeeScript](http://coffeescript.org)
 -   [lein-cssgenbuild](https://github.com/MichaelDrogalis/lein-cssgenbuild) Generate stylesheets from cssgen

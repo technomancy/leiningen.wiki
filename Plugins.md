@@ -202,6 +202,7 @@ Please note that inclusion on this list does not constitute endorsement by the L
 -   [lein-s3-wagon-vault](https://github.com/wadeandwendy/lein-s3-wagon-vault) Pull AWS credentials for s3-wagon-private from Hashicorp Vault
 -   [lein-set-version](https://github.com/pallet/lein-set-version) Sets the version number in your project.clj
 -   [lein-sha-version](https://github.com/pallet/lein-sha-version) Middleware to set the project version based on git SHA
+-   [lein-git-inject](https://github.com/day8/lein-git-inject) Middleware to set the project version based on the latest Git tag
 -   [lein-sitemap](https://github.com/hashobject/lein-sitemap) Plugin for resubmitting sitemaps to Google Webmaster Tools. 
 -   [lein-tar](http://github.com/technomancy/lein-tar) Create a tarball of your project and its dependencies, formerly lein-release
 -   [lein-zip](https://github.com/gorillalabs/lein-zip) Create a ZIP file

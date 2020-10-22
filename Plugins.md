@@ -6,6 +6,7 @@ If you’ve created a [plugin](https://github.com/technomancy/leiningen/blob/mas
 Please note that inclusion on this list does not constitute endorsement by the Leiningen maintainers.
 
 ## Development Tools
+-   [lein-inferv](https://github.com/devth/lein-inferv) An opinionated Leiningen plugin for inferring versions from UTC timestamp and git sha
 -   [lein-v](https://github.com/roomkey/lein-v) A leiningen plugin for integrating project versions more tightly with git.  Never edit `project.clj` again to update a version.  See the [blog post](https://techblog.roomkey.com/posts/2016-07-21-versions.html). 
 -   [lein-cljfmt](https://github.com/weavejester/cljfmt) A tool for formatting Clojure code
 -   [lein-kibit](https://github.com/jonase/kibit) static code analysis to find more idiomatic ways to write your Clojure code.

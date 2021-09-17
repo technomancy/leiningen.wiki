@@ -233,6 +233,7 @@ Please note that inclusion on this list does not constitute endorsement by the L
 -   [moarweba](https://github.com/tuddman/moarweba)  Get up and running with a RESTful web-server in one minute.
 -   [touchme](https://github.com/sogilis/touchme) Touch files when html (by example) files are modified. Can be used to update enlive templates.
 -   [lein-sitecompiler](https://github.com/dbushenko/lein-sitecompiler) The plugin allows generating a static website. Supports many template engines such as Mustache, Hiccup, Cuma, Fleet, Markdown.
+-   [lein-tornado](https://github.com/JanSuran03/lein-tornado) A plugin for fast automatic recompilation of [Tornado](https://github.com/JanSuran03/tornado) stylesheets to generate CSS efficiently and easily.
 
 ## Databases
 

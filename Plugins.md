@@ -108,6 +108,7 @@ Please note that inclusion on this list does not constitute endorsement by the L
 -   [lein-repetition-hunter](https://github.com/fractalLabs/lein-repetition-hunter) find repetitions in clojure code
 -   [lein-template-replace](https://github.com/MShobana/lein-template-replace) substitute templates with given values
 -   [lein-tools-deps](https://github.com/RickMoynihan/lein-tools-deps) `tools.deps` support for leiningen.
+-   [lein-git-revisions](https://github.com/esuomi/lein-git-revisions) Automatically control Leiningen project version based on Git metadata. Supports extremely configurable version patterns and is 100% hands off after initial setup.
 
 ## Compilers
 
@@ -137,7 +138,6 @@ Please note that inclusion on this list does not constitute endorsement by the L
 -   [lein-thriftc](https://github.com/xsc/lein-thriftc) Compile Thrift
 -   [lein-typescript](https://github.com/vbauer/lein-typescript) Compile [TypeScript](https://github.com/Microsoft/TypeScript)
 -   [lein-zinc](https://github.com/k2n/lein-zinc) Compile Scala and Java with [Typesafe zinc](https://github.com/typesafehub/zinc) incremental compiler.
--   [lein-git-revisions](https://github.com/esuomi/lein-git-revisions) Automatically control Leiningen project version based on Git metadata. Supports extremely configurable version patterns and is 100% hands off after initial setup.
 
 ## Testing
 

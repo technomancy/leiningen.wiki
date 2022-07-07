@@ -1,7 +1,7 @@
 # Upgrading
 
 Interested in upgrading from Leiningen 1 to Leiningen 2? I don't blame you! Look at
-[all those great features](https://github.com/technomancy/leiningen/blob/stable/NEWS.md).
+[all those great features](https://codeberg.org/leiningen/leiningen/blob/stable/NEWS.md).
 Let me offer some tips for getting started.
 
 ## Installation
@@ -99,7 +99,7 @@ Leiningen 2 uses jars straight from the local maven repository
 directory as 1.x does.
 
 You may find the
-[lein-pprint](https://github.com/technomancy/leiningen/tree/master/lein-pprint)
+[lein-pprint](https://codeberg.org/leiningen/leiningen/tree/main/lein-pprint)
 plugin useful for debugging your project, especially the effect of
 various profiles being applied.
 

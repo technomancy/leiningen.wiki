@@ -1,6 +1,6 @@
 This wiki is used for brainstorming and community documentation rather
 than official docs; see
-[the doc/ directory of the source](https://github.com/technomancy/leiningen/tree/master/doc)
+[the doc/ directory of the source](https://codeberg.org/leiningen/leiningen/tree/main/doc)
 for official documentation.
 
 [[Upgrading]]

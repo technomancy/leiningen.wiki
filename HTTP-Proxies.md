@@ -50,4 +50,4 @@ Replacing `proxy_host` with your SOCKS proxy's hostname or IP, and `proxy_port` 
 
 For unexpected behaviours could be useful to check the
 _get-proxy-settings_ function on
-http://github.com/technomancy/leiningen/blob/master/leiningen-core/src/leiningen/core/classpath.clj#L86
+http://codeberg.org/leiningen/leiningen/blob/main/leiningen-core/src/leiningen/core/classpath.clj#L86

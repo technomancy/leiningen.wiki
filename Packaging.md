@@ -14,4 +14,4 @@ Leiningen is available in a number of package managers:
 Please note that these are 3rd-party releases not supported by the Leiningen team.
 
 If your package manager doesn't include Leiningen, the manual install process is described in the
-[README](https://codeberg.org/leiningen/leiningen/blob/stable/README.md).
+[README](https://codeberg.org/leiningen/leiningen/src/stable/README.md).

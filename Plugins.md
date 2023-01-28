@@ -186,6 +186,7 @@ Please note that inclusion on this list does not constitute endorsement by the L
 -   [lein-docker](https://github.com/sarnowski/lein-docker) Build and push Docker images
 -   [lein-emr](https://github.com/dpetrovics/lein-emr) Create jobflows on Amazon Elastic MapReduce.
 -   [lein-fpm](https://github.com/bts/lein-fpm) Build packages for multiple platforms (rpm, deb, etc.) using [fpm](https://github.com/jordansissel/fpm)
+-   [lein-gitlab-cart](https://gitlab.com/hissyfit/lein-gitlab-cart) A plugin to access and deploy to GitLab package registries.
 -   [lein-heroku](https://github.com/heroku/lein-heroku) The official Heroku Leiningen plugin. Deploy locally built artifacts to Heroku.
 -   [lein-heroku-deploy](https://github.com/juggler/lein-heroku-deploy) Simplify your Heroku deploy
 -   [lein-immutant](https://github.com/immutant/lein-immutant) Manage and deploy applications to an [Immutant](http://immutant.org) server

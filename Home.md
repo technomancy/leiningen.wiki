@@ -1,14 +1,5 @@
-This wiki is used for brainstorming and community documentation rather
-than official docs; see
-[the doc/ directory of the source](https://codeberg.org/leiningen/leiningen/src/main/doc)
-for official documentation.
+Leiningen and its wiki are now [hosted on
+Codeberg](https://codeberg.org/leiningen/leiningen/wiki) and [moving
+off Github](https://github.com/technomancy/leiningen/blob/main/.github/README.md).
 
-[Plugins](Plugins)
-
-[Packaging](Packaging)
-
-[Repeatability](Repeatability)
-
-[HTTP Proxies](HTTP-Proxies)
-
-[Faster](Faster)
+Please update your links!

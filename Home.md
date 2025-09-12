@@ -3,12 +3,12 @@ than official docs; see
 [the doc/ directory of the source](https://codeberg.org/leiningen/leiningen/src/main/doc)
 for official documentation.
 
-[[Plugins]]
+[Plugins](Plugins)
 
-[[Packaging]]
+[Packaging](Packaging)
 
-[[Repeatability]]
+[Repeatability](Repeatability)
 
-[[HTTP Proxies]]
+[HTTP Proxies](HTTP-Proxies)
 
-[[Faster]]
+[Faster](Faster)

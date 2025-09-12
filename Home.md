@@ -1,2 +1,14 @@
-The Leiningen wiki is still [hosted on github](https://github.com/technomancy/leiningen/wiki)
-while we [wait](https://codeberg.org/leiningen/leiningen/issues/13) for codeberg to fix the [access bug in their wiki](https://codeberg.org/Codeberg/Community/issues/28).
+This wiki is used for brainstorming and community documentation rather
+than official docs; see
+[the doc/ directory of the source](https://codeberg.org/leiningen/leiningen/src/main/doc)
+for official documentation.
+
+[[Plugins]]
+
+[[Packaging]]
+
+[[Repeatability]]
+
+[[HTTP Proxies]]
+
+[[Faster]]
